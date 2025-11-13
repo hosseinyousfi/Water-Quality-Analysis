@@ -31,9 +31,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Data
-*.csv
-*.xlsx
 *.json
 
 # Models

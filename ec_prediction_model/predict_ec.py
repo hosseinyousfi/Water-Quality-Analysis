@@ -54,7 +54,7 @@ except Exception as e:
     print(f"Error: {e}")
     pipeline = None
 
-def predict_ec(input_data_dict):
+def predict_ec_func(input_data_dict):
     """
     Predicts Electric Conductivity (Ec) from a dictionary of raw input data.
     

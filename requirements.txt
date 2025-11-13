@@ -4,3 +4,6 @@ scikit-learn
 pycaret
 matplotlib
 seaborn
+fastapi
+uvicorn[standard]
+pydantic
