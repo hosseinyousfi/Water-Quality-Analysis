@@ -1,4 +1,4 @@
-Water Quality Analysis and Prediction Models
+# Water Quality Analysis and Prediction Models
 
 This project contains two machine learning models related to water quality, both exposed through a FastAPI server for easy integration and API-based prediction.
 
@@ -90,8 +90,8 @@ pip install -r requirements.txt
 
 3. Place any model artifacts you want the server to load into the project root (optional):
 
-- `best_model.pkl` — potability model (if you have it)
-- `ec_prediction_pipeline.pkl` — EC pipeline (if you have it)
+- `Potability_model.pkl` — potability model (if you have it)
+- `ec_prediction_model.pkl` — EC pipeline (if you have it)
 
 If you don't have the trained pickles, the predictor scripts under each model folder can be used with locally trained models or data.
 
