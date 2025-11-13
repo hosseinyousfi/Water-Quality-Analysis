@@ -1,0 +1,45 @@
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Data
+*.csv
+*.xlsx
+*.json
+
+# Models
+*.pkl
+*.joblib
+*.h5
+
+# Jupyter 
+.ipynb_checkpoints
